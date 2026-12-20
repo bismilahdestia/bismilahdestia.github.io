@@ -11,7 +11,7 @@
 <meta property="og:description" content="Web3 · Smart Contracts · DeFi. PoC-validated findings and responsible disclosure."/>
 <meta property="og:type" content="profile"/>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Setia Nugraha","jobTitle":"Security Researcher & Bug Bounty Hunter","email":"mailto:setianugraha924@gmail.com","url":"https://github.com/bismilahdestia","sameAs":["https://github.com/bismilahdestia"],"address":{"@type":"PostalAddress","addressCountry":"ID"},"knowsAbout":["Web3 Security","Smart Contract Security","DeFi Security","Bug Bounty","Responsible Disclosure"]}
+{"@context":"https://schema.org","@type":"Person","name":"Setia Nugraha","jobTitle":"Security Researcher & Bug Bounty Hunter","email":"mailto:setianugraha924@gmail.com","url":"https://github.com/bismilahdestia","sameAs":["https://github.com/bismilahdestia"],"address":{"@type":"PostalAddress","addressCountry":"ID"},"knowsAbout":["Web3 Security","Smart Contract Security","DeFi Security","Bug Bounty","Responsible Disclosure","Tailwind CSS","Astro","Next.js","React","GSAP","Framer Motion","WebGL"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -151,6 +151,17 @@ h2{font-family:"Archivo",sans-serif;font-size:clamp(30px,4vw,44px);letter-spacin
 .principle h3{margin:0 0 9px;font-family:"Archivo",sans-serif;font-size:19px}
 .principle p{margin:0;color:var(--muted);line-height:1.7;font-size:15px}
 
+/* tech stack */
+.stack-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stack-item{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;transition:border-color .2s}
+.stack-item:hover{border-color:var(--line2)}
+.stack-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.stack-top .no{font-family:"IBM Plex Mono",monospace;color:var(--mint);font-size:12.5px}
+.stack-best{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--cyan);border:1px solid var(--line2);border-radius:999px;padding:5px 11px;white-space:nowrap}
+.stack-item h3{font-family:"Archivo",sans-serif;font-size:21px;letter-spacing:-.015em;margin:18px 0 10px;line-height:1.3}
+.stack-item p{color:var(--muted);line-height:1.68;margin:0;font-size:15px;flex:1}
+.stack-item .tags{margin-top:20px}
+
 /* contact */
 .contact{margin:88px 0 72px;background:linear-gradient(135deg,#0d2018,#0a1219 62%);border:1px solid #1e4636;border-radius:26px;padding:48px;display:grid;grid-template-columns:1.02fr .98fr;gap:48px;overflow:hidden}
 .contact h2{font-size:clamp(30px,4vw,42px)}
@@ -187,7 +198,7 @@ footer a:hover{color:var(--mint)}
 @media(max-width:960px){
   .hero{grid-template-columns:1fr;padding-top:52px;gap:42px}
   .panel-card,.contact{grid-template-columns:1fr}
-  .services{grid-template-columns:1fr}
+  .services,.stack-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
   .principles{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr}
@@ -224,6 +235,7 @@ footer a:hover{color:var(--mint)}
     <div class="nav-links">
       <a href="#services">Services</a>
       <a href="#expertise">Expertise</a>
+      <a href="#stack">Stack</a>
       <a href="#method">Method</a>
       <a href="#principles">Principles</a>
       <a class="btn btn-mint" href="#contact">Contact Me</a>
@@ -339,10 +351,46 @@ footer a:hover{color:var(--mint)}
     <div class="panel-card" id="tabPanel"></div>
   </section>
 
+  <section id="stack">
+    <div class="sec-head">
+      <div>
+        <div class="kicker">// 03 — tech stack</div>
+        <h2>The stack behind fast,<br>modern landing pages</h2>
+      </div>
+      <p>Security is the core work — but the same discipline applies to the front end: pick the right tool for the job, ship only what&rsquo;s needed, and keep it fast on a phone.</p>
+    </div>
+    <div class="stack-grid">
+      <article class="stack-item">
+        <div class="stack-top"><span class="no">STACK 01</span><span class="stack-best">best for · fast UI builds</span></div>
+        <h3>Tailwind CSS + HTML / React / Next.js</h3>
+        <p>The de facto standard for building hero sections, feature grids, pricing tables and responsive layouts fast — without piling up custom CSS.</p>
+        <div class="tags"><span class="tag">Hero sections</span><span class="tag">Feature grids</span><span class="tag">Pricing</span><span class="tag">Responsive layout</span></div>
+      </article>
+      <article class="stack-item">
+        <div class="stack-top"><span class="no">STACK 02</span><span class="stack-best">best for · static landing pages</span></div>
+        <h3>Astro</h3>
+        <p>Ideal when the focus is a static landing page, SEO and top performance scores — because JavaScript is shipped only where it&rsquo;s actually needed.</p>
+        <div class="tags"><span class="tag">Static sites</span><span class="tag">SEO</span><span class="tag">Performance</span><span class="tag">Minimal JS</span></div>
+      </article>
+      <article class="stack-item">
+        <div class="stack-top"><span class="no">STACK 03</span><span class="stack-best">best for · interactive products</span></div>
+        <h3>Next.js / React + modern UI components</h3>
+        <p>The right call when a landing page needs dynamic interaction, page transitions, or a connection to a dashboard or a complex form.</p>
+        <div class="tags"><span class="tag">Dynamic UI</span><span class="tag">Page transitions</span><span class="tag">Dashboards</span><span class="tag">Complex forms</span></div>
+      </article>
+      <article class="stack-item">
+        <div class="stack-top"><span class="no">STACK 04</span><span class="stack-best">best for · polish &amp; motion</span></div>
+        <h3>Animation &amp; visuals — GSAP / Framer Motion / WebGL</h3>
+        <p>Used sparingly — on scroll, in micro-interactions, or in the hero — as long as it stays light and never makes a phone lag.</p>
+        <div class="tags"><span class="tag">Scroll animation</span><span class="tag">Micro-interactions</span><span class="tag">Hero visuals</span><span class="tag">Mobile-light</span></div>
+      </article>
+    </div>
+  </section>
+
   <section id="method">
     <div class="sec-head">
       <div>
-        <div class="kicker">// 03 — methodology</div>
+        <div class="kicker">// 04 — methodology</div>
         <h2>A repeatable hunt,<br>not random luck</h2>
       </div>
       <p>The same disciplined loop on every target — so findings are real, reproducible, and easy for a team to triage and fix.</p>
@@ -364,7 +412,7 @@ footer a:hover{color:var(--mint)}
   <section id="principles">
     <div class="sec-head">
       <div>
-        <div class="kicker">// 04 — principles</div>
+        <div class="kicker">// 05 — principles</div>
         <h2>How I work with teams</h2>
       </div>
       <p>Bug bounty only works on trust. These are the rules I hunt by — every program, every report.</p>
@@ -378,7 +426,7 @@ footer a:hover{color:var(--mint)}
 
   <section id="contact" class="contact" aria-label="Contact">
     <div>
-      <div class="kicker">// 05 — contact</div>
+      <div class="kicker">// 06 — contact</div>
       <h2>Let's make your protocol harder to break.</h2>
       <p class="intro">Running a bug bounty program, preparing a launch, or need a private channel for a sensitive finding? Email is the fastest way to reach me — I read every message personally.</p>
       <div class="contact-list">
@@ -447,6 +495,7 @@ footer a:hover{color:var(--mint)}
     <div class="foot-links">
       <a href="#services">Services</a>
       <a href="#expertise">Expertise</a>
+      <a href="#stack">Stack</a>
       <a href="#method">Method</a>
       <a href="mailto:setianugraha924@gmail.com">setianugraha924@gmail.com</a>
       <a href="https://github.com/bismilahdestia" target="_blank" rel="noopener">GitHub ↗</a>
